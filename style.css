@@ -17,4 +17,7 @@ h2 { font-size: 20px; margin: 36px 0 8px; color: #67E8F9; }
 a { color: #67E8F9; }
 code { background: #1F1236; padding: 2px 6px; border-radius: 6px; }
 li { margin: 6px 0; }
+.yt { display: flex; gap: 16px; align-items: flex-start; margin-top: 32px; padding: 18px 20px;
+      border: 1px solid #2A1D46; border-radius: 14px; background: #150C2A; }
+.yt p { margin: 0; }
 nav { margin-top: 40px; padding-top: 20px; border-top: 1px solid #2A1D46; }
